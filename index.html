@@ -315,24 +315,28 @@
 
     /* Featured Game Card */
     .game-link-card {
-      margin-top: 12px;
+      margin-top: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
-      padding: 14px;
-      border-radius: 12px;
-      background: var(--bg);
-      border: 1px solid var(--cyan);
+      justify-content: center;
+      gap: 12px;
+      padding: 22px;
+      border-radius: 14px;
+      background: var(--panel);
+      border: 1px solid var(--border);
       color: var(--text);
       text-decoration: none;
     }
     .game-link-card img {
-      width: 96px;
-      height: 96px;
-      border-radius: 20px;
+      width: 128px;
+      height: 128px;
+      border-radius: 24px;
       object-fit: cover;
       border: 2px solid var(--cyan);
+    }
+    .game-link-card strong {
+      font-size: 18px;
     }
 
     /* Connect Links */
@@ -450,7 +454,7 @@
           <div class="banner-slide"><img src="banner4.jpg" alt="Sprint Banner 4" /></div>
           <div class="banner-slide"><img src="banner5.jpg" alt="Sprint Banner 5" /></div>
           <div class="banner-slide"><img src="banner6.webp" alt="Sprint Banner 6" /></div>
-          <div class="banner-slide"><img src="banner7.webp" alt="Sprint Banner 7" /></div>
+          <div class="banner-slide"><img src="banner7.jpg" alt="Sprint Banner 7" /></div>
           <div class="banner-slide"><img src="banner8.jpg" alt="Sprint Banner 8" /></div>
           <div class="banner-slide"><img src="banner9.jpg" alt="Sprint Banner 9" /></div>
           <div class="banner-slide"><img src="banner10.jpg" alt="Sprint Banner 10" /></div>
@@ -461,7 +465,7 @@
           <div class="banner-slide"><img src="banner4.jpg" alt="Sprint Banner 4" /></div>
           <div class="banner-slide"><img src="banner5.jpg" alt="Sprint Banner 5" /></div>
           <div class="banner-slide"><img src="banner6.webp" alt="Sprint Banner 6" /></div>
-          <div class="banner-slide"><img src="banner7.webp" alt="Sprint Banner 7" /></div>
+          <div class="banner-slide"><img src="banner7.jpg" alt="Sprint Banner 7" /></div>
           <div class="banner-slide"><img src="banner8.jpg" alt="Sprint Banner 8" /></div>
           <div class="banner-slide"><img src="banner9.jpg" alt="Sprint Banner 9" /></div>
           <div class="banner-slide"><img src="banner10.jpg" alt="Sprint Banner 10" /></div>
@@ -484,6 +488,10 @@
         alongside major benchmarks—counting <strong>Garena</strong> and <strong>GTA</strong> as main competitors, with
         sub-competitors including <strong>Granny</strong>, <strong>Minecraft</strong>, and <strong>Clash of Clans</strong>.
       </p>
+    </section>
+
+    <!-- Separate One Shot Box -->
+    <section class="card" style="padding:0;overflow:hidden;">
       <a class="game-link-card" href="https://dh-developer-sprint.github.io/One-Shot_game-hub/">
         <img src="oneshot-logo.jpg" alt="One Shot Logo" />
         <strong>One Shot</strong>
