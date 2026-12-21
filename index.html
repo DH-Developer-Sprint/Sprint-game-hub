@@ -54,6 +54,7 @@
       border: 1px solid var(--border);
       background: url("splash.jpg") center/cover no-repeat, var(--panel);
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
     }
@@ -316,12 +317,14 @@
     /* Featured Game Card */
     .game-link-card {
       margin-top: 0;
+      min-height: 270px;
+      width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      padding: 22px;
+      gap: 16px;
+      padding: 32px 24px;
       border-radius: 14px;
       background: var(--panel);
       border: 1px solid var(--border);
@@ -329,14 +332,14 @@
       text-decoration: none;
     }
     .game-link-card img {
-      width: 128px;
-      height: 128px;
-      border-radius: 24px;
+      width: 176px;
+      height: 176px;
+      border-radius: 30px;
       object-fit: cover;
-      border: 2px solid var(--cyan);
+      border: 2.5px solid var(--cyan);
     }
     .game-link-card strong {
-      font-size: 18px;
+      font-size: 24px;
     }
 
     /* Connect Links */
@@ -444,7 +447,7 @@
   </aside>
 
   <main>
-    <!-- 10 Photo-only Banners (continuous right-to-left movement, no arrows) -->
+    <!-- Photo-only Banners (continuous right-to-left movement, no arrows) -->
     <section class="card">
       <div class="banner-stage">
         <div class="banner-track" id="bannerTrack">
@@ -454,7 +457,6 @@
           <div class="banner-slide"><img src="banner4.jpg" alt="Sprint Banner 4" /></div>
           <div class="banner-slide"><img src="banner5.jpg" alt="Sprint Banner 5" /></div>
           <div class="banner-slide"><img src="banner6.webp" alt="Sprint Banner 6" /></div>
-          <div class="banner-slide"><img src="banner7.jpg" alt="Sprint Banner 7" /></div>
           <div class="banner-slide"><img src="banner8.jpg" alt="Sprint Banner 8" /></div>
           <div class="banner-slide"><img src="banner9.jpg" alt="Sprint Banner 9" /></div>
           <div class="banner-slide"><img src="banner10.jpg" alt="Sprint Banner 10" /></div>
@@ -465,7 +467,6 @@
           <div class="banner-slide"><img src="banner4.jpg" alt="Sprint Banner 4" /></div>
           <div class="banner-slide"><img src="banner5.jpg" alt="Sprint Banner 5" /></div>
           <div class="banner-slide"><img src="banner6.webp" alt="Sprint Banner 6" /></div>
-          <div class="banner-slide"><img src="banner7.jpg" alt="Sprint Banner 7" /></div>
           <div class="banner-slide"><img src="banner8.jpg" alt="Sprint Banner 8" /></div>
           <div class="banner-slide"><img src="banner9.jpg" alt="Sprint Banner 9" /></div>
           <div class="banner-slide"><img src="banner10.jpg" alt="Sprint Banner 10" /></div>
