@@ -16,6 +16,8 @@
       --panel-2: #122c56;
       --blue: #007bff;
       --cyan: #38bdf8;
+      --green: #16a34a;
+      --green-hover: #15803d;
       --text: #eef6ff;
       --muted: #9bb7d6;
       --border: rgba(56, 189, 248, 0.28);
@@ -317,19 +319,22 @@
     /* Featured Game Card */
     .game-link-card {
       margin-top: 0;
-      min-height: 270px;
+      min-height: 290px;
       width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 16px;
-      padding: 32px 24px;
+      padding: 30px 24px;
       border-radius: 14px;
       background: var(--panel);
       border: 1px solid var(--border);
       color: var(--text);
-      text-decoration: none;
+    }
+    .game-link-card strong {
+      font-size: 24px;
+      letter-spacing: 0.02em;
     }
     .game-link-card img {
       width: 176px;
@@ -338,8 +343,20 @@
       object-fit: cover;
       border: 2.5px solid var(--cyan);
     }
-    .game-link-card strong {
-      font-size: 24px;
+    .green-btn {
+      display: inline-block;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 12px 28px;
+      border-radius: 10px;
+      border: 1px solid #22c55e;
+      transition: background 0.2s ease;
+    }
+    .green-btn:hover {
+      background: var(--green-hover);
     }
 
     /* Connect Links */
@@ -493,10 +510,11 @@
 
     <!-- Separate One Shot Box -->
     <section class="card" style="padding:0;overflow:hidden;">
-      <a class="game-link-card" href="https://dh-developer-sprint.github.io/One-Shot_game-hub/">
-        <img src="oneshot-logo.jpg" alt="One Shot Logo" />
+      <div class="game-link-card">
         <strong>One Shot</strong>
-      </a>
+        <img src="oneshot-logo.jpg" alt="One Shot Logo" />
+        <a class="green-btn" href="https://dh-developer-sprint.github.io/One-Shot_game-hub/">Install OneShot</a>
+      </div>
     </section>
 
     <!-- Connect with Sprint -->
